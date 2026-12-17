@@ -81,7 +81,7 @@ footer {
  
   
  
-* {
+ {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -1229,47 +1229,4 @@ body {
         height: 200px;
     }
 
-}
-
-
-/* SHARED FOOTER - SAME STYLE ON EVERY PAGE */
-
-.site-footer {
-    background-color: black;
-    color: white;
-    text-align: center;
-    padding: 20px 0;
-    font-family: Arial, sans-serif;
-}
-
-.footer-container {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 30px;
-}
-
-.footer-col h3 {
-    color: white;
-}
-
-.footer-col ul {
-    list-style: none;
-    padding: 0;
-}
-
-.footer-col a {
-    color: white;
-    text-decoration: none;
-}
-
-.footer-col a:hover {
-    text-decoration: underline;
-}
-
-.footer-bottom {
-    margin-top: 15px;
-    padding-top: 10px;
-    color: #aaa;
-    font-size: 12px;
 }

@@ -1076,3 +1076,215 @@ body {
     }
 
 }
+
+/* BIO PAGE */
+
+.bio-page {
+    background-color: white;
+    color: #333;
+    padding-top: 50px;
+}
+
+.bio-page .bio-content {
+    background-color: white;
+    padding: 0;
+}
+
+.bio-page .container {
+    text-align: left;
+}
+
+
+/* INTRO */
+
+.bio-intro {
+    padding: 65px 0 45px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.bio-intro h1 {
+    font-size: 42px;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    color: black;
+}
+
+.bio-small-heading {
+    font-size: 13px;
+    color: #777;
+    letter-spacing: 2px;
+}
+
+.bio-intro-text {
+    font-size: 17px;
+    color: #666;
+}
+
+
+/* ABOUT ME */
+
+.bio-about {
+    padding: 55px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.bio-page h2 {
+    font-size: 29px;
+    font-weight: bold;
+    color: #222;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.bio-about p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 18px;
+}
+
+
+/* INTERESTS */
+
+.bio-interests {
+    padding: 55px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.bio-subtitle {
+    color: #777;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.bio-interest-card {
+    border: 1px solid #eeeeee;
+    margin-bottom: 25px;
+    background-color: white;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.bio-interest-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.bio-card-info {
+    padding: 15px;
+}
+
+.bio-card-info h3 {
+    font-size: 21px;
+    font-weight: bold;
+    color: #222;
+    margin-top: 5px;
+}
+
+.bio-card-info p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+}
+
+
+/* FUTURE PLANS */
+
+.bio-future {
+    padding: 55px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.bio-future p {
+    max-width: 750px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555;
+}
+
+
+/* WEBSITES */
+
+.bio-websites {
+    padding: 55px 0 70px;
+}
+
+.bio-website-link {
+    display: block;
+    padding: 15px 20px;
+    border: 1px solid #eeeeee;
+    border-radius: 5px;
+    margin-bottom: 12px;
+    text-decoration: none;
+    color: #333;
+    transition: 0.2s;
+}
+
+.bio-website-link h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.bio-website-link p {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+.bio-website-link:hover {
+    background-color: #f8f8f8;
+    text-decoration: none;
+    color: #007bff;
+}
+
+
+/* FOOTER */
+
+.bio-page .site-footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    border: none;
+}
+
+.bio-page .footer-bottom {
+    border-top: none;
+    margin-top: 15px;
+    padding-top: 10px;
+    color: #aaa;
+    font-size: 12px;
+}
+
+
+/* MOBILE */
+
+@media screen and (max-width: 767px) {
+
+    .bio-intro {
+        padding: 50px 15px 35px;
+    }
+
+    .bio-intro h1 {
+        font-size: 32px;
+    }
+
+    .bio-about,
+    .bio-interests,
+    .bio-future,
+    .bio-websites {
+        padding: 40px 15px;
+    }
+
+    .bio-page h2 {
+        font-size: 25px;
+    }
+
+    .bio-interest-card img {
+        height: 200px;
+    }
+
+}

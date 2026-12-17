@@ -47,7 +47,7 @@
           </div>
         </nav>
        
-        <div class="parallax text-center"> <h1 class="sushi"><strong>Welcome to greatness</strong></h1>
+        <div class="parallax text-center"> <h1 class="sushi"><strong id="greeting">Welcome to greatness</strong></h1>
              <button onclick="window.location.href='bio.html';" style="
         background-color: #007bff; 
         color: white; 
@@ -84,7 +84,7 @@
     <div class="footer-col">
       <h3>Connect</h3>
       <ul class="social-links">
-        <li><a href="https://mail.google.com/mail/u/0/#inbox" target="_blank">Contact Me</a></li>
+        <li><a href="mailto:sachitt.bas@lvjusd.org.com" target="_blank">Contact Me</a></li>
       </ul>
     </div>
   </div>
@@ -99,6 +99,19 @@
 
 
 <html>
+<script>
+  // Get the current hour of the day (0 to 23)
+  const hour = new Date().getHours();
+  const greetingElement = document.getElementById("greeting");
 
+  // Determine the correct greeting based on the time
+  if (hour < 12) {
+    greetingElement.innerText = "Good morning! Welcome to greatness.";
+  } else if (hour < 18) {
+    greetingElement.innerText = "Good afternoon! Welcome to greatness.";
+  } else {
+    greetingElement.innerText = "Good evening! Welcome to greatness.";
+  }
+</script>
 
 <body>

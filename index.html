@@ -23,6 +23,7 @@
         <div class="container-fluid">
 
             <div class="navbar-header">
+
                 <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
                     <span class="icon-bar"></span>
                     <span class="icon-bar"></span>
@@ -32,13 +33,19 @@
                 <a class="navbar-brand active" href="index.html">
                     <span class="glyphicon glyphicon-home"></span>
                 </a>
+
             </div>
 
             <div class="collapse navbar-collapse" id="myNavbar">
+
                 <ul class="nav navbar-nav">
-                    <li><a href="bio.html">Bio</a></li>
+
+                    <li>
+                        <a href="bio.html">Bio</a>
+                    </li>
 
                     <li class="dropdown">
+
                         <a class="dropdown-toggle" data-toggle="dropdown" href="#">
                             Project<span class="caret"></span>
                         </a>
@@ -50,47 +57,48 @@
                             <li><a href="Project.html">Project 4</a></li>
                             <li><a href="Project.html">Project 5</a></li>
                         </ul>
+
                     </li>
+
                 </ul>
 
                 <ul class="nav navbar-nav navbar-right">
-                    <li class="login"><a href="login.html">Games</a></li>
+                    <li class="login">
+                        <a href="login.html">Games</a>
+                    </li>
                 </ul>
-            </div>
 
+            </div>
         </div>
     </nav>
 
-    <!-- MAIN CONTENT -->
-    <main>
+    <!-- HOMEPAGE BACKGROUND -->
+    <div class="parallax text-center">
 
-        <div class="parallax text-center">
+        <h1 class="sushi">
+            <strong id="greeting">Welcome to greatness</strong>
+        </h1>
 
-            <h1 class="sushi">
-                <strong id="greeting">Welcome to greatness</strong>
-            </h1>
+        <button onclick="window.location.href='bio.html';" style="
+            background-color: #007bff;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        ">
+            Click me to learn about me
+        </button>
 
-            <button onclick="window.location.href='bio.html';" style="
-                background-color: #007bff;
-                color: white;
-                font-size: 16px;
-                font-weight: bold;
-                padding: 12px 24px;
-                border: none;
-                border-radius: 25px;
-                cursor: pointer;
-                box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-                transition: 0.3s;
-            ">
-                Click me to learn about me
-            </button>
-
-        </div>
-
-    </main>
+    </div>
 
     <!-- FOOTER -->
     <footer class="site-footer">
+
         <div class="footer-container">
 
             <div class="footer-col"></div>
@@ -98,14 +106,18 @@
             <div class="footer-col">
                 <h3>About</h3>
                 <ul>
-                    <li><a href="https://granadahigh.livermoreschools.org/">My School</a></li>
+                    <li>
+                        <a href="https://granadahigh.livermoreschools.org/">My School</a>
+                    </li>
                 </ul>
             </div>
 
             <div class="footer-col">
                 <h3>Connect</h3>
                 <ul class="social-links">
-                    <li><a href="mailto:sachitt.bas@lvjusd.org">Contact Me</a></li>
+                    <li>
+                        <a href="mailto:sachitt.bas@lvjusd.org">Contact Me</a>
+                    </li>
                 </ul>
             </div>
 
@@ -114,9 +126,10 @@
         <div class="footer-bottom">
             <p>&copy; 2026 Created by Sachitt Baskar. All rights reserved.</p>
         </div>
+
     </footer>
 
-    <!-- GREETING SCRIPT -->
+    <!-- GREETING -->
     <script>
         const hour = new Date().getHours();
         const greetingElement = document.getElementById("greeting");
